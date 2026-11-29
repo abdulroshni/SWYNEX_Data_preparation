@@ -1,0 +1,201 @@
+﻿Order_ID,Order_Date,Customer_ID,Product,Category,Quantity,Unit_Price,Sales_Amount,Region,Payment_Method,Order_Status
+ORD0001,2026-02-01,CUST029,Keyboard,Electronics,1.0,999.0,999.0,South,UPI,Delivered
+ORD0002,2026-01-04,CUST012,Wallet,Accessories,4.0,664.05,2656.2,South,Credit Card,Delivered
+ORD0003,2026-01-29,CUST058,Travel Mug,Home & Kitchen,2.0,471.45,942.9,Central,Debit Card,Delivered
+ORD0004,2026-02-05,CUST020,Water Bottle,Home & Kitchen,4.0,299.0,1196.0,South,Debit Card,Delivered
+ORD0005,2026-02-15,,Keyboard,Electronics,4.0,949.05,3796.2,Central,Debit Card,Delivered
+ORD0006,2026-04-29,CUST049,Pen Set,Stationery,5.0,114.0,570.0,North,Net Banking,Pending
+ORD0007,2026-04-01,CUST009,Wallet,Accessories,3.0,699.0,2097.0,North,Credit Card,Pending
+ORD0008,2026-02-18,CUST036,Keyboard,Electronics,2.0,949.05,1898.1,West,Debit Card,Shipped
+ORD0009,2026-03-27,CUST035,Desk Lamp,electronics,3.0,799.0,2397.0,North,Net Banking,Shipped
+ORD0010,2026-03-01,CUST049,Travel Mug,Home & Kitchen,2.0,449.0,898.0,East,Net Banking,Shipped
+ORD0011,2026-04-16,CUST005,Desk Lamp,Home & Kitchen,1.0,799.0,799.0,East,Cash,Pending
+ORD0012,2026-01-28, CUST014 ,Keyboard,Electronics,2.0,999.0,1998.0,West,Cash,Cancelled
+ORD0013,2026-02-01,CUST072,Water Bottle,Home & Kitchen,3.0,299.0,897.0,Central,Debit Card,Cancelled
+ORD0014,2026-01-29,CUST018,Wallet,Accessories,4.0,699.0,2796.0,,Cash,Delivered
+ORD0015,2026-03-22,CUST021,Wireless Mouse,Electronics,1.0,599.0,599.0,West,Net Banking,Delivered
+ORD0016,2026-03-09,CUST033,USB Cable,Electronics,4.0,208.95,835.8,Central,UPI,Delivered
+ORD0017,2026-01-15,CUST038,Travel Mug,Home & Kitchen,3.0,449.0,1347.0,West,Credit Card,Cancelled
+ORD0018,2026-03-06,CUST014,Wireless Mouse,Electronics,3.0,599.0,1797.0,East,Net Banking,Shipped
+ORD0019,2026-03-11,CUST068,Water Bottle,Home & Kitchen,3.0,299.0,897.0,North,Net Banking,Pending
+ORD0020,2026-04-29,CUST047,Pen Set,Home and Kitchen,1.0,114.0,114.0,East,Credit Card,Delivered
+ORD0021,2026-01-11,CUST063,Notebook,Stationery,5.0,76.0,380.0,North,Net Banking,Shipped
+ORD0022,2026-02-03,CUST068,Water Bottle,Home & Kitchen,4.0,299.0,1196.0,Central,Cash,Shipped
+ORD0023,21/02/2026,CUST084,Travel Mug,Home & Kitchen,2.0,449.0,898.0,East,Cash,Cancelled
+ORD0024,2026-01-09,CUST044,Keyboard,Electronics,2.0,999.0,1998.0,North,Net Banking,Shipped
+ORD0025,2026-01-10,CUST081,Wallet,Accessories,2.0,664.05,1328.1,North,Credit Card,Delivered
+ORD0026,2026-03-07,CUST031,Wireless Mouse,Electronics,3.0,569.05,1707.15,East,Cash,Shipped
+ORD0027,2026-02-01,CUST061,Travel Mug,Home & Kitchen,2.0,,942.9,West,Credit Card,Delivered
+ORD0028,2026-02-24,CUST053,Keyboard,Electronics,4.0,999.0,3996.0,West,UPI,Delivered
+ORD0029,2026-04-13,CUST014,Wireless Mouse,Electronics,4.0,599.0,2396.0,South,Credit Card,Shipped
+ORD0030,2026-02-24,CUST024,Travel Mug,Home & Kitchen,4.0,449.0,1796.0,East,Cash,Shipped
+ORD0031,2026-01-07,CUST084,Keyboard,Electronics,4.0,949.05,3796.2,Central,UPI,Delivered
+ORD0032,2026-03-04,CUST062,Notebook,Stationery,2.0,84.0,168.0, south ,Cash,Delivered
+ORD0033,2026-02-19,CUST034,Water Bottle,Home & Kitchen,4.0,284.05,1136.2,West,Debit Card,Cancelled
+ORD0034,2026-01-25,CUST038,Travel Mug,Home & Kitchen,4.0,449.0,1796.0,South,UPI,Delivered
+ORD0035,2026-03-16,CUST062,Desk Lamp,Home & Kitchen,three,759.05,759.05,Central,Net Banking,Shipped
+ORD0036,2026-04-19,CUST024,Wireless Mouse,Electronics,5.0,569.05,2845.25,North,Net Banking,Delivered
+ORD0037,2026-05-01,CUST073,Notebook,Stationery,4.0,76.0,304.0,South,Net Banking,Delivered
+ORD0038,2026-03-26,CUST075,Wallet,Accessories,1.0,733.95,733.95,Central,Net Banking,Pending
+ORD0039,2026-01-31,CUST034,Backpack,Accessories,2.0,1299.0,2598.0,West,Credit Card,Pending
+ORD0040,2026-01-02,CUST059,Pen Set,Stationery,3.0,114.0,342.0,Central,,Delivered
+ORD0041,2026-03-06,CUST034,Keyboard,Electronics,5.0,999.0,4995.0,South,Debit Card,Delivered
+ORD0042,2026-01-21,CUST057,Notebook,Stationery,3.0,80.0,240.0,Central,Debit Card,Delivered
+ORD0043,2026-05-01,CUST018,Travel Mug,Home & Kitchen,3.0,426.55,1279.65,East,UPI,Delivered
+ORD0044,2026-02-06,CUST078,Travel Mug,Home & Kitchen,2.0,449.0,898.0,South,Debit Card,Shipped
+ORD0045,2026-02-02,CUST007,Backpack,Accessories,5.0,1363.95,6819.75,North,Cash,Pending
+ORD0046,2026-04-09,CUST017,Wireless Mouse,Electronics,1.0,599.0,599.0,East,Credit Card,Cancelled
+ORD0047,2026-01-15,CUST010,Travel Mug,Home & Kitchen,4.0,426.55,1706.2,South,upi,Delivered
+ORD0048,2026-02-25,CUST017,Desk Lamp,Home & Kitchen,5.0,799.0,3995.0,North,Debit Card,Pending
+ORD0049,2026-03-29,CUST032,Wireless Mouse,Electronics,3.0,599.0,1797.0,North,Debit Card,Cancelled
+ORD0050,04-21-2026,CUST021,Wallet,Accessories,2.0,699.0,1398.0,South,Cash,Delivered
+ORD0051,2026-04-13,CUST032,Water Bottle,Home & Kitchen,3.0,313.95,941.85,East,Credit Card,Delivered
+ORD0052,2026-01-29,CUST026,USB Cable,Electronics,1.0,208.95,208.95,West,Debit Card,Pending
+ORD0053,2026-03-26,CUST025,Notebook,Stationery,2.0,76.0,152.0,West,Debit Card,Pending
+ORD0054,2026-03-24,CUST066,Keyboard,Electronics,3.0,999.0,2997.0,West,Net Banking,Pending
+ORD0055,2026-01-23,CUST075,Wireless Mouse,Electronics,1.0,599.0,599.0,East,UPI,Delivered
+ORD0056,2026-04-04,CUST041,Wallet,Accessories,4.0,699.0,2796.0,West,Net Banking,Delivered
+ORD0057,2026-02-02,CUST006,USB Cable,Electronics,5.0,199.0,995.0,West,UPI,Shipped
+ORD0058,2026-03-27,CUST043,Desk Lamp,Home & Kitchen,4.0,759.05,3036.2,Central,Debit Card,Delivered
+ORD0059,2026-03-27,CUST053,Backpack,Accessories,,1299.0,6495.0,East,Cash,Pending
+ORD0060,2026-02-23,CUST049,Travel Mug,Home & Kitchen,2.0,449.0,898.0,South,Net Banking,Pending
+ORD0061,2026-02-08,CUST037,USB Cable,Electronics,5.0,189.05,945.25,South,Cash,Pending
+ORD0062,2026-03-28,CUST028,Pen Set,Stationery,4.0,126.0,504.0,Central,Cash,Shipped
+ORD0063,2026-01-12,CUST031,Keyboard,Electronics,3.0,999.0,2997.0,East,Credit Card,Shipped
+ORD0064,2026-02-01,CUST061,Water Bottle,Home & Kitchen,1.0,284.05,284.05,Central,UPI,Cancelled
+ORD0065,2026-04-02,CUST050,USB Cable,Electronics,5.0,199.0,995.0,West,Cash,delivered 
+ORD0066,2026-04-10,CUST055,Water Bottle,Home & Kitchen,1.0,284.05,284.05,South,Credit Card,Cancelled
+ORD0067,2026-04-28,CUST016,Wireless Mouse,Electronics,5.0,599.0,2995.0,West,Credit Card,Cancelled
+ORD0068,2026-04-07,CUST057,Travel Mug,Home & Kitchen,5.0,449.0,2245.0,Central,Net Banking,Cancelled
+ORD0069,2026-04-06,CUST061,Travel Mug,Home & Kitchen,4.0,449.0,1796.0,West,Debit Card,Shipped
+ORD0070,2026-03-22,CUST031,Backpack,Accessories,5.0,1363.95,6819.75,East,Cash,Delivered
+ORD0071,2026-02-12,CUST041,Backpack,Accessories,2.0,1299.0,2598.0,Central,UPI,Shipped
+ORD0072,2026-03-30,CUST020,Water Bottle,Home & Kitchen,2.0,313.95,627.9,South,UPI,Cancelled
+ORD0073,2026-02-23,CUST008,USB Cable,Electronics,3.0,208.95,626.85,South,Cash,Cancelled
+ORD0074,2026-03-03,CUST001,Wallet,Accessories,1.0,₹799,733.95,East,Debit Card,Cancelled
+ORD0075,2026-03-04,CUST029,USB Cable,Electronics,5.0,199.0,995.0,East,Cash,Cancelled
+ORD0076,2026-03-27,CUST052,Wireless Mouse,Electronics,4.0,599.0,2396.0,South,Cash,Shipped
+ORD0077,2026-04-27,CUST051,Wallet,Accessories,5.0,664.05,3320.25,Central,Net Banking,Delivered
+ORD0078,2026-04-21,CUST060,Keyboard,,4.0,999.0,3996.0,South,UPI,Pending
+ORD0079,2026-02-28,CUST042,USB Cable,Electronics,3.0,199.0,597.0,East,Cash,Pending
+ORD0080,2026-03-02,CUST003,USB Cable,Electronics,3.0,189.05,567.15,Central,UPI,Pending
+ORD0081,2026-04-07,CUST004,Notebook,Stationery,1.0,76.0,76.0,South,Credit Card,Delivered
+ORD0082,2026-01-17,CUST061,Wallet,Accessories,2.0,699.0,1398.0,North,Net Banking,Shipped
+ORD0083,2026-01-22,CUST078, wireless mouse ,Stationery,3.0,120.0,360.0,Central,UPI,Shipped
+ORD0084,2026-04-29,CUST040,Backpack,Accessories,1.0,1234.05,1234.05,Central,Cash,Cancelled
+ORD0085,2026-01-14,CUST039,Notebook,Stationery,1.0,80.0,80.0,Central,UPI,Delivered
+ORD0086,2026-03-26,CUST048,Desk Lamp,Home & Kitchen,5.0,838.95,4194.75,North,Net Banking,Pending
+ORD0087,2026-01-14,CUST056,Wireless Mouse,Electronics,4.0,628.95,2515.8,East,Cash,Shipped
+ORD0088,not_available,CUST069,USB Cable,Electronics,2.0,199.0,398.0,West,Cash,Cancelled
+ORD0089,2026-04-20,CUST032,Wallet,Accessories,3.0,699.0,2097.0,North,Debit Card,Cancelled
+ORD0090,2026-02-13,CUST004,Notebook,Stationery,4.0,84.0,336.0,West,Debit Card,Shipped
+ORD0091,2026-04-13,CUST034,Pen Set,Stationery,2.0,120.0,240.0,East,Debit Card,Pending
+ORD0092,,CUST031,Travel Mug,Home & Kitchen,1.0,449.0,449.0,West,Cash,Shipped
+ORD0093,2026-04-12,CUST003,Pen Set,Stationery,4.0,126.0,504.0,North,Debit Card,Shipped
+ORD0094,2026-03-26,CUST075,USB Cable,Electronics,2.0,199.0,398.0,East,Cash,Pending
+ORD0095,2026-02-15,CUST059,USB Cable,Electronics,5.0,199.0,995.0,East,Debit Card,Pending
+ORD0096,2026-02-10,CUST016,Notebook,Stationery,1.0,80.0,80.0,Central,Credit Card,Shipped
+ORD0097,2026-04-03,CUST076,Notebook,Stationery,4.0,80.0,320.0,Central,Net Banking,Pending
+ORD0098,2026-01-30,CUST047,Keyboard,Electronics,2.0,999.0,1998.0,South,Debit Card,Delivered
+ORD0099,2026-01-06,CUST007,Travel Mug,Home & Kitchen,2.0,449.0,898.0,Central,Debit Card,Shipped
+ORD0100,2026-03-15,CUST037,Pen Set,Stationery,1.0,114.0,114.0,West,Cash,Cancelled
+ORD0101,2026-02-02,CUST062,Desk Lamp,Home & Kitchen,2.0,759.05,1518.1,North,UPI,Cancelled
+ORD0102,2026-01-20,CUST020,Pen Set,Stationery,1.0,114.0,114.0,Central,Debit Card,Delivered
+ORD0103,2026-03-19,CUST077,Notebook,Stationery,1.0,84.0,84.0,Central,Credit Card,Cancelled
+ORD0104,2026-04-21,CUST076,Pen Set,Stationery,4.0,120.0,480.0,West,Debit Card,Delivered
+ORD0105,2026-03-22,CUST028,Wallet,Accessories,1.0,699.0,699.0,NORTH,UPI,Shipped
+ORD0106,2026-01-21,CUST001,Notebook,Stationery,2.0,76.0,152.0,West,Cash,Cancelled
+ORD0107,2026-02-06,CUST037,Backpack,Accessories,1.0,1299.0,1299.0,West,UPI,Shipped
+ORD0108,2026-02-24,CUST015,Backpack,Accessories,5.0,1299.0,6495.0,Central,Credit Card,Shipped
+ORD0109,2026-01-08,CUST022,Backpack,Accessories,2.0,1234.05,2468.1,East,Net Banking,Pending
+ORD0110,2026-03-30,CUST039,Pen Set,Stationery,1.0,126.0,126.0,West,Debit Card,Cancelled
+ORD0111,2026-04-24,CUST056,Pen Set,Stationery,1.0,114.0,114.0,East,Net Banking,Pending
+ORD0112,2026-03-28,CUST074,Wireless Mouse,Electronics,1.0,599.0,599.0,Central,UPI,Pending
+ORD0113,2026-03-02,CUST067,Wallet,Accessories,1.0,699.0,699.0,West,Debit Card,Shipped
+ORD0114,2026-01-12,CUST061,Wallet,Accessories,4.0,733.95,,East,Cash,Pending
+ORD0115,2026-02-12,CUST053,Desk Lamp,Home & Kitchen,1.0,799.0,799.0,West,Debit Card,Cancelled
+ORD0116,2026-01-12,CUST041,Travel Mug,Home & Kitchen,1.0,471.45,471.45,East,Debit Card,Delivered
+ORD0117,2026-03-26,CUST070,USB Cable,Electronics,5.0,189.05,945.25,West,Cash,Delivered
+ORD0118,2026-03-21,CUST064,Notebook,Stationery,5.0,80.0,400.0,West,UPI,Shipped
+ORD0119,2026-04-29,CUST037,Backpack,Accessories,5.0,1299.0,6495.0,West,Cash,Delivered
+ORD0120,2026-04-01,CUST021,Wireless Mouse,Electronics,5.0,599.0,2995.0,East,Net Banking,Delivered
+ORD0121,2026-01-29,CUST015,Travel Mug,Home & Kitchen,4.0,426.55,1706.2,West,UPI,Shipped
+ORD0122,2026-02-23,CUST062,Pen Set,Stationery,3.0,120.0,"1,299.00",West,Credit Card,Cancelled
+ORD0123,2026-01-25,CUST077,Travel Mug,Home & Kitchen,2.0,471.45,942.9,Central,Credit Card,Delivered
+ORD0124,2026-04-30,CUST065,Backpack,Accessories,4.0,1299.0,5196.0,East,UPI,Pending
+ORD0125,2026-04-21,CUST020,Backpack,Accessories,5.0,1363.95,6819.75,West,Net Banking,Cancelled
+ORD0126,2026-02-28,CUST042,Desk Lamp,Home & Kitchen,3.0,838.95,2516.85,South,Credit Card,Cancelled
+ORD0127,2026-02-10,CUST061,Notebook,Stationery,4.0,76.0,304.0,West,Cash,Shipped
+ORD0128,2026-03-06,CUST076,Pen Set,Stationery,1.0,120.0,120.0,East,UPI,Cancelled
+ORD0129,2026-01-02,CUST019,Keyboard,Electronics,5.0,1048.95,5244.75,West,Credit Card,Delivered
+ORD0130,2026-03-21,CUST051,Pen Set,Stationery,3.0,120.0,360.0,North,Credit card,Cancelled
+ORD0131,2026-03-21,CUST009,Desk Lamp,Home & Kitchen,4.0,759.05,3036.2,South,Debit Card,Shipped
+ORD0132,2026-04-08,CUST082,Keyboard,Electronics,4.0,949.05,3796.2,North,Cash,Shipped
+ORD0133,2026-02-11,CUST008,Backpack,Accessories,1.0,1234.05,1234.05,East,Debit Card,Pending
+ORD0134,2026-03-09,CUST053,USB Cable,Electronics,2.0,199.0,398.0,Central,Credit Card,Shipped
+ORD0135,2026-03-21,CUST031,Water Bottle,Home & Kitchen,1.0,313.95,313.95,West,Net Banking,Shipped
+ORD0136,2026-02-28,CUST033,Notebook,Stationery,4.0,80.0,320.0,North,Cash,Pending
+ORD0137,2026-02-26,CUST045,Travel Mug,Home & Kitchen,2.0,426.55,853.1,Central,Debit Card,Cancelled
+ORD0138,2026-01-26,CUST050,Backpack,Accessories,4.0,1299.0,5196.0,West,UPI,Shipped
+ORD0139,2026-03-15,CUST038,USB Cable,Electronics,5.0,199.0,995.0,East,UPI,Cancelled
+ORD0140,2026-04-27,CUST078,Backpack,Accessories,1.0,1234.05,1234.05,West,Debit Card,Shipped
+ORD0141,2026-03-23,CUST025,Wallet,Accessories,3.0,699.0,2097.0,Central,Debit Card,Shipped
+ORD0142,2026-04-11,CUST057,Keyboard,Electronics,1.0,999.0,999.0,North,Net Banking,Pending
+ord0143,2026-02-11,CUST054,Water Bottle,Home & Kitchen,1.0,299.0,299.0,South,Credit Card,Shipped
+ORD0144,2026-04-17,CUST022,Travel Mug,Home & Kitchen,3.0,449.0,1347.0,East,Cash,Pending
+ORD0145,2026-01-10,CUST019,Desk Lamp,Home & Kitchen,1.0,838.95,838.95,South,Cash,Pending
+ORD0146,2026-02-03,CUST069,Keyboard,Electronics,4.0,949.05,3796.2,North,Cash,Pending
+ORD0147,2026-04-16,CUST082,,Accessories,5.0,1363.95,6819.75,East,UPI,Shipped
+ORD0148,2026-04-28,CUST079,Pen Set,Stationery,1.0,120.0,120.0,South,UPI,Cancelled
+ORD0149,2026-01-18,CUST006,Backpack,Accessories,4.0,1234.05,4936.2,North,Debit Card,Cancelled
+ORD0150,2026-04-24,CUST069,Keyboard,Electronics,1.0,999.0,999.0,South,Cash,Cancelled
+ORD0151,2026-03-17,CUST020,Desk Lamp,Home & Kitchen,5.0,838.95,4194.75,West,UPI,Cancelled
+ORD0152,2026-01-05,CUST048,Wallet,Accessories,4.0,699.0,2796.0,South,Cash,Cancelled
+ORD0153,2026-03-29,CUST048,Notebook,Stationery,3.0,76.0,228.0,Central,Debit Card,Delivered
+ORD0154,2026-01-16,CUST059,USB Cable,Electronics,3.0,199.0,597.0,North,Credit Card,Delivered
+ORD0155,2026-01-17,CUST073,Wireless Mouse,Electronics,3.0,599.0,1797.0,South,UPI,Shipped
+ORD0156,2026-02-12,CUST019,Wallet,Accessories,2.0,699.0,1398.0,Central,UPI,Pending
+ORD0157,2026-04-13,CUST023,Water Bottle,Home & Kitchen,2.0,299.0,598.0,North,UPI,Shipped
+ORD0158,17-Mar-2026,CUST042,Wireless Mouse,Electronics,3.0,599.0,1797.0,North,Credit Card,Pending
+ORD0159,2026-03-09,CUST015,Wireless Mouse,Electronics,2.0,628.95,1257.9,North,Cash,Cancelled
+ORD0160,2026-02-27,CUST065,Desk Lamp,Home & Kitchen,5.0,759.05,3795.25,South,Net Banking,Delivered
+ORD0161,2026-03-24,CUST004,Travel Mug,Home & Kitchen,3.0,471.45,1414.35,North,Cash,Cancelled
+ORD0162,2026-04-02,CUST057,USB Cable,Electronics,1.0,208.95,208.95,North,UPI,Pending
+ORD0163,2026-01-17,CUST036,Wallet,Accessories,2.0,664.05,1328.1,Central,Net Banking,Pending
+ORD0164,2026-02-28,CUST065,USB Cable,Electronics,5.0,199.0,995.0,Central,Cash,Delivered
+ORD0165,2026-02-25,CUST058,Keyboard,Electronics,5.0,999.0,4995.0,South,Cash,Pending
+ORD0166,2026-04-04,CUST013,Pen Set,Stationery,-2,126.0,504.0,East,Cash,Pending
+ORD0167,2026-03-29,CUST061,Backpack,Accessories,3.0,1299.0,3897.0,North,UPI,Delivered
+ORD0168,2026-04-06,CUST048,Keyboard,Electronics,4.0,949.05,3796.2,South,Net Banking,Delivered
+ORD0169,2026-03-27,CUST016,Wallet,Accessories,5.0,699.0,3495.0,West,Debit Card,Cancelled
+ORD0170,2026-02-15,CUST014,Wireless Mouse,Electronics,3.0,599.0,1797.0,Central,Net Banking,Shipped
+ORD0171,2026-04-19,CUST014,Water Bottle,Home & Kitchen,4.0,299.0,1196.0,East,Net Banking,Pending
+ORD0172,2026-04-14,CUST055,Keyboard,Electronics,3.0,999.0,2997.0,Central,Net Banking,
+ORD0173,2026-01-24,CUST035,Wallet,Accessories,3.0,664.05,1992.15,East,Debit Card,Pending
+ORD0174,2026-03-14,CUST085,Wireless Mouse,Electronics,2.0,599.0,1198.0,West,UPI,Shipped
+ORD0175,2026-02-18,CUST054,Wireless Mouse,Electronics,1.0,599.0,599.0,West,Debit Card,Shipped
+ORD0176,2026-04-10,CUST073,Desk Lamp,Home & Kitchen,3.0,799.0,2397.0,Central,UPI,Delivered
+ORD0177,2026-03-28,CUST011,Water Bottle,Home & Kitchen,2.0,284.05,568.1,East,Cash,Cancelled
+ORD0178,2026-02-23,CUST035,Pen Set,Stationery,5.0,126.0,630.0,South,Net Banking,Delivered
+ORD0179,2026-02-06,CUST076,Desk Lamp,Home & Kitchen,4.0,759.05,3036.2,West,Net Banking,Pending
+ORD0180,2026-03-18,CUST008,Wireless Mouse,Electronics,2.0,-150,1257.9,North,Credit Card,Pending
+ORD0181,2026-02-07,CUST042,Notebook,Stationery,2.0,80.0,160.0,North,UPI,Cancelled
+ORD0182,2026-02-18,CUST069,USB Cable,Electronics,2.0,199.0,398.0,South,Net Banking,Pending
+ORD0183,2026-02-25,CUST003,Keyboard,Electronics,4.0,949.05,3796.2,West,UPI,Pending
+ORD0184,2026-04-01,CUST082,Wallet,Accessories,4.0,733.95,2935.8,West,Debit Card,Delivered
+ORD0185,2026-01-22,CUST080,USB Cable,Electronics,1.0,199.0,199.0,West,Debit Card,Delivered
+ORD0186,2026-02-25,CUST076,USB Cable,Electronics,1.0,199.0,199.0,West,Net Banking,Delivered
+ORD0187,2026-01-29,CUST043,USB Cable,Electronics,3.0,199.0,597.0,South,UPI,Delivered
+ORD0188,2026-04-26,CUST045,Travel Mug,Home & Kitchen,5.0,449.0,2245.0,East,Credit Card,Shipped
+ORD0189,2026-01-26,,Keyboard,Electronics,2.0,999.0,1998.0,Central,Credit Card,Delivered
+ORD0190,2026-04-07,CUST073,Water Bottle,Home & Kitchen,4.0,313.95,1255.8,Central,Cash,Pending
+ORD0191,2026-01-09,CUST061,Desk Lamp,Home & Kitchen,2.0,838.95,1677.9,West,Debit Card,Pending
+ORD0192,2026-03-06,CUST010,Wallet,Accessories,1.0,699.0,699.0,East,Cash,Cancelled
+ORD0193,2026-04-17,CUST037,Wireless Mouse,Electronics,1.0,599.0,599.0,North,UPI,Cancelled
+ORD0194,2026-02-27,CUST074,Pen Set,Stationery,5.0,114.0,570.0,South,Debit Card,Cancelled
+ORD0195,2026-02-27,CUST014,Travel Mug,Home & Kitchen,2.0,426.55,853.1,East,UPI,Shipped
+ORD0196,2026-02-26,CUST068,Wireless Mouse,Electronics,2.0,628.95,1257.9,Central,Net Banking,Shipped
+ORD0197,2026-02-19,CUST053,Desk Lamp,Home & Kitchen,3.0,799.0,2397.0,East,Net Banking,Delivered
+ORD0198,2026-01-13,CUST072,Desk Lamp,Home & Kitchen,1.0,799.0,799.0,West,Debit Card,Pending
+ORD0199,2026-01-11,CUST075,Wallet,Accessories,2.0,699.0,1398.0,South,Debit Card,Pending
+ORD0041,2026-03-06,CUST034,Keyboard,Electronics,5.0,999.0,4995.0,South,Debit Card,Delivered
